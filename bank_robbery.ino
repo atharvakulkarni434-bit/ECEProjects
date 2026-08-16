@@ -544,7 +544,7 @@ if (fireDelay < 1500) fireDelay = 1500;
 }
 
 // ==========================================
-//               MAIN SYSTEM
+//     MAIN SYSTEM: START + WIN/LOSS LOOP
 // ==========================================
 
 void setup() {
